@@ -4,32 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JOKENPÔ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <div class="topo">
             <div class="info">
-                <div class="placar"></div>
-                <div class="foto"></div>
+                <div class="placar">
+                    <h1 class="pontuação"></h1>
+                </div>
+                <div class="foto">
+                    <img src="../img/4.png" alt="bravo" class="bravo" style="display: none">
+                    <img src="../img/5.png" alt="feliz" class="feliz">
+                    <img src="../img/6.png" alt="triste" class="triste" style="display: none;">
+                    <img src="../img/7.png" alt="sorrindo" class="sorrindo" style="display: none;">
+                </div>
             </div>
             <div class="jogo">
                 <div class="jogadabot"></div>
                 <div class="jogadaplayer"></div>
             </div>
-            <div class="reiniciar">
+            <div class="novojogo">
                 <button class="botaoreiniciar">
-                    <h1>Reiniciar</h1>
+                    <h1 class="reiniciar">Reiniciar</h1>
                 </button>
             </div>
         </div>
         <div class="baixo">
             <div class="botoes">
-                <div class="botaopedra"></div>
-                <div class="botaopapel"></div>
-                <div class="botaotesoura"></div>
+                <div class="containerpedra">
+                    <button class="botaopedra">
+                        <img src="../img/1.png" alt="" class="fotopedra">
+                    </button>
+                </div>
+                <div class="containerpapel">
+                    <button class="botaopapel">
+                        <img src="../img/2.png" alt="" class="fotopapel">
+                    </button>
+                </div>
+                <div class="containertesoura">
+                    <button class="botaotesoura">   
+                        <img src="../img/3.png" alt="" class="fototesoura">
+                    </button>
+                </div>
             </div>
         </div>
     </div>
+<script src="../assets/app.js"></script>
 </body>
 </html>

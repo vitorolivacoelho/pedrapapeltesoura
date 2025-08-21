@@ -2,19 +2,22 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Luckiest Guy", cursive;
+
 }
 
 body{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100%;
+    height: 100vh;
+    width: 100vw;
 }
 
 .container{
     width: 85%;
     height: 100vh;
-    background-color: purple;
+    background-color: rgb(255, 255, 255);
     flex-direction: column;
     display: flex;
     justify-content: center;
@@ -31,57 +34,99 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-between;
+    border-radius: 1vw;
+    margin-top: 10px;
 }
 .info{
     width: 100%;
     height: 21%;
-    background-color: red;
+    background-color: rgb(70, 70, 70);
     display: flex;
     align-items: center;
     justify-content: center;
     justify-content: space-between;
+    border-radius: 1vw 1vw 0 0;
+    border-top: 2px solid;
+    border-left: 2px solid;
+    border-right: 2px solid;
+
 }
 .placar{
     width: 12%;
     height: 40%;
-    background-color: turquoise;
+    background-color: rgb(255, 255, 255);
     margin-left: 10%;
-    border-radius: 1vw;
+    border-radius: 2vh;
+    border: 2px solid;
 }
 .foto{
     width: 13%;
-    height: 98%;
-    background-color: chartreuse;
+    height: 85%;
+    background-color: rgb(255, 255, 255);
     margin-right: 29.5vw;
-    border-radius: 7%;
+    border-radius: 1vh;
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
+.bravo{
+    width: 100%;
+    height: 100%;
+}
+.feliz{
+    width: 100%;
+    height: 100%;
+}
+.triste{
+    width: 100%;
+    height: 100%;
+}
+.sorrindo{
+    width: 100%;
+    height: 100%;
+}
+
 
 .jogo{
     width: 100%;
     height: 70%;
-    background-color: yellow;
+    background-color: rgb(70, 70, 70);
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    border-left: 2px solid;
+    border-right: 2px solid;
 }
 .jogadabot{
     width: 20%;
     height: 45%;
-    background-color: teal;
+    background-color: rgb(255, 255, 255);
+    border-top: 2px solid;
+    border-left: 2px solid;
+    border-RIGHT: 2px solid;
 }
 .jogadaplayer{
     width: 20%;
     height: 45%;
-    background-color: brown;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 2px solid;
+    border-left: 2px solid;
+    border-RIGHT: 2px solid;
 }
 
-.reiniciar{
+.novojogo{
     width: 100%;
     height: 9%;
-    background-color: orange;
+    background-color: rgb(70, 70, 70);
     display: flex;
-    align-items: center;
+    border-radius: 0 0 1vw 1vw;
+    border-bottom: 2px solid;
+    border-left: 2px solid;
+    border-bottom: 2px solid;
+    border-right: 2px solid;
 }
 .botaoreiniciar{
     margin-left: 52.5vw;
@@ -92,24 +137,28 @@ body{
     align-items: center;
     justify-content: center;
     font-size: 1rem;
+    background-color: white;
+    border-radius: 1vh;
+
 }
-h1{
+.reiniciar{
     font-size: 160%;
     line-height: 1;
+    font-weight: 100;
 }
 
 .baixo{
     width: 100%;
     height: 22%;
-    background-color: blue;
+    background-color: rgb(255, 255, 255);
     display: flex;
     align-items: center;
     justify-content: center;
 }
 .botoes{
     width: 95%;
-    height: 80%;
-    background-color: pink;
+    height: 90%;
+    background-color: rgb(255, 255, 255);
     margin-top: 0.5%;
     display: flex;
     justify-content: center;
@@ -118,22 +167,84 @@ h1{
     flex-direction: row;
 }
 
-.botaopedra{
+.containerpedra {
     width: 30%;
     height: 100%;
     background-color: mediumslateblue;
     border-radius: 1vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
-.botaopapel{
+
+.botaopedra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 1vw;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+
+.fotopedra {
+    width: 40%;
+    height: 100%;
+    transform: rotate(270deg) scaleX(-1);
+}
+.containerpapel{
     width: 30%;
     height: 100%;
     background-color: royalblue;
     border-radius: 1vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
-.botaotesoura{
+.botaopapel{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 1vw;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+.fotopapel{
+    width: 40%;
+    height: 100%;
+    transform: rotate(320deg);
+}
+
+
+.containertesoura{
     width: 30%;
     height: 100%;
     background-color: aquamarine;
     border-radius: 1vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+}
+.botaotesoura{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 1vw;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+.fototesoura{
+    width: 40%;
+    height: 100%;
+    transform: rotate(270deg);
 }
 
